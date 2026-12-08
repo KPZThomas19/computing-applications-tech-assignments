@@ -1,48 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-  <nav class="nav-simple"> </nav>
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Navigation Lab - About</title>
-  <link rel="stylesheet" href="css/style.css">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Project 01: Personal Landing Page</title>
+        
+  <!-- Link to your CSS file -->
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+ <header class="site-header">
+    <div class="header-inner">
+      <h1><a href="index.html">Katherine P.Z. Thomas</a></h1>      
 
-  <nav class="nav-simple">
-    <ul> <li><a href="index.html">Home</a></li>
-     
-      <li><a href="about.html">About</a></li>
-      <li></li> <a href="projects/index.html">Projects</a> </li>
- <li><a href="gallery/index.html">Gallery</a></li>
-    </ul>
-  </nav>
+      <nav aria-label="Main Navigation">
+        <ul class="site-nav">
+          <li><a href="about.html">About</a></li>
+          
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<main>
+       <!-- 2. ABOUT SECTION -->
+    <section class="page-main">
+      <div class="content-section">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I graduated with high honors from Tarrant County College this past May and am currently pursuing a Bachelor’s degree in Leadership Studies with a minor in Human Resources at Texas Tech University. Alongside my studies, I bring more than 18 years of operational and customer experience leadership across healthcare, retail, finance, and travel, directing multi-site teams of up to 350 people.
+          </p>
+          <p>
+            Outside of work and coursework, I am deeply invested in community leadership—serving as the founding Chapter President of the Delta Chi Chapter of Tri Psi Sorority at Tulane University, a longtime Girl Scout leader, and a Project Graduation Co-Chair. My goal is to combine human-centered leadership with operational excellence to help teams thrive.
+          </p>
+          <a href="#projects" class="btn">Explore My Work</a>
+        </div>
+      </div>
+    </section>
+</main>
 
-  <main>
-    <h1>About This Exercise</h1>
-
-    <p>This page demonstrates a different navigation style from the homepage. Notice how the navigation uses the
-      <strong>nav-simple</strong> class for a vertical list layout.
-    </p>
-
-    <h2>What You're Learning</h2>
-
-    <p>Multi-page websites require understanding how pages connect through relative file paths. This exercise helps you
-      practice:</p>
-
-    <ul>
-      <li>Linking between pages at the root level</li>
-      <li>Linking from root pages to nested pages</li>
-      <li>Linking from nested pages back to root pages</li>
-      <li>Maintaining a shared stylesheet across all pages</li>
-    </ul>
-
-    <p>Once you fix all the links, you can focus on experimenting with different navigation styles and customizing them
-      to match your personal aesthetic.</p>
-  </main>
-
+  <footer id="contact" class="site-footer">
+    <div class="container footer-flex">
+      <p>Based in Southlake, Texas</p>
+      <p>
+        Contact: <a href="mailto:Kpzthomas19@gmail.com" class="footer-link">Kpzthomas19@gmail.com Cell: 925-389-2135</a>
+      </p>
+      <p>2026 Katherine P.Z. Thomas</p>
+    </div>
+  </footer>
 </body>
+
+
 
 </html>
